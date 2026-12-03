@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>衣橱</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="mast">
+    <div class="mast-inner">
+      <div class="brand-row">
+        <div>
+          <p class="eyebrow">本机</p>
+          <h1>衣橱</h1>
+        </div>
+        <p class="mast-count" id="mast-count">正在读取</p>
+      </div>
+      <form class="find" id="find-form" role="search">
+        <label for="find-q">找衣服</label>
+        <input id="find-q" type="search" placeholder="这件衣服在哪？颜色、品牌、编号都能查" autocomplete="off" spellcheck="false">
+        <button class="btn-brass" type="submit">查找</button>
+      </form>
+      <nav class="sections" aria-label="分区">
+        <button type="button" class="nav-btn" data-nav="overview">总览</button>
+        <button type="button" class="nav-btn" data-nav="clothes">衣服</button>
+        <button type="button" class="nav-btn" data-nav="spaces">空间</button>
+        <button type="button" class="nav-btn" data-nav="plan">规划</button>
+      </nav>
+    </div>
+  </header>
+  <main id="app">
+    <p class="hint">正在读取衣橱…</p>
+  </main>
+  <dialog id="clothes-dialog"></dialog>
+  <dialog id="space-dialog"></dialog>
+  <dialog id="confirm-dialog">
+    <form method="dialog" class="dialog-body">
+      <p data-confirm-text></p>
+      <div class="dialog-actions">
+        <span class="spacer"></span>
+        <button type="submit" class="btn quiet" value="no">取消</button>
+        <button type="submit" class="btn danger" value="yes">删除</button>
+      </div>
+    </form>
+  </dialog>
+  <script src="/app.js"></script>
+</body>
+</html>
