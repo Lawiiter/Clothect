@@ -3,3 +3,5 @@ __pycache__/
 data/*.db
 data/*.db-wal
 data/*.db-shm
+wardrobe-relation-system/node_modules/
+wardrobe-relation-system/dist/
